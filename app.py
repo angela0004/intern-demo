@@ -4,7 +4,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
-        message = b"Hello from the interns' CI/CD pipeline!\n"
+        message = b"Hello from Angela's updated CI/CD pipeline! Version 2\n"
 
         self.send_response(200)
         self.send_header("Content-Type", "text/plain; charset=utf-8")
